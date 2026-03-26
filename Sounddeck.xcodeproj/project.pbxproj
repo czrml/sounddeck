@@ -6,15 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		D3FDCA1C2F736B7200EFF1B3 /* FactoryKit in Frameworks */ = {isa = PBXBuildFile; productRef = D3FDCA1B2F736B7200EFF1B3 /* FactoryKit */; };
+		D3FDCA1E2F736B7200EFF1B3 /* FactoryTesting in Frameworks */ = {isa = PBXBuildFile; productRef = D3FDCA1D2F736B7200EFF1B3 /* FactoryTesting */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		D3FDC8982F70BCD000EFF1B3 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = D3FDC8802F70BCCE00EFF1B3 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = D3FDC8872F70BCCE00EFF1B3;
-			remoteInfo = Sounddeck;
-		};
-		D3FDC8A22F70BCD000EFF1B3 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = D3FDC8802F70BCCE00EFF1B3 /* Project object */;
 			proxyType = 1;
@@ -26,23 +24,50 @@
 /* Begin PBXFileReference section */
 		D3FDC8882F70BCCE00EFF1B3 /* Sounddeck.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Sounddeck.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D3FDC8972F70BCD000EFF1B3 /* SounddeckTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SounddeckTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		D3FDC8A12F70BCD000EFF1B3 /* SounddeckUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SounddeckUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		D3763EAF2F75CF1D0008D843 /* Exceptions for "Sounddeck" folder in "SounddeckTests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Core/Album.swift,
+				Core/Artist.swift,
+				"Core/Local Track Service/LocalTrackService.swift",
+				"Core/Local Track Service/LocalTrackService+Mock.swift",
+				"Core/Remote Track Service/Paginated.swift",
+				"Core/Remote Track Service/RemoteTrackService.swift",
+				"Core/Remote Track Service/RemoteTrackService+Mock.swift",
+				Core/Track.swift,
+				"Services/Database/LocalTrackService+Live.swift",
+				Services/Database/TrackModel.swift,
+				Services/Network/Responses/SearchResultResponse.swift,
+				Services/PlaybackManager.swift,
+				ServiceSupport/Network/NetworkCore.swift,
+			);
+			target = D3FDC8962F70BCD000EFF1B3 /* SounddeckTests */;
+		};
+		D3763EC12F75D2F40008D843 /* Exceptions for "Sounddeck" folder in "Sounddeck" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = D3FDC8872F70BCCE00EFF1B3 /* Sounddeck */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		D3FDC88A2F70BCCE00EFF1B3 /* Sounddeck */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				D3763EC12F75D2F40008D843 /* Exceptions for "Sounddeck" folder in "Sounddeck" target */,
+				D3763EAF2F75CF1D0008D843 /* Exceptions for "Sounddeck" folder in "SounddeckTests" target */,
+			);
 			path = Sounddeck;
 			sourceTree = "<group>";
 		};
 		D3FDC89A2F70BCD000EFF1B3 /* SounddeckTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = SounddeckTests;
-			sourceTree = "<group>";
-		};
-		D3FDC8A42F70BCD000EFF1B3 /* SounddeckUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = SounddeckUITests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -52,6 +77,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D3FDCA1C2F736B7200EFF1B3 /* FactoryKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -59,13 +85,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		D3FDC89E2F70BCD000EFF1B3 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
+				D3FDCA1E2F736B7200EFF1B3 /* FactoryTesting in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -77,7 +97,6 @@
 			children = (
 				D3FDC88A2F70BCCE00EFF1B3 /* Sounddeck */,
 				D3FDC89A2F70BCD000EFF1B3 /* SounddeckTests */,
-				D3FDC8A42F70BCD000EFF1B3 /* SounddeckUITests */,
 				D3FDC8892F70BCCE00EFF1B3 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -87,7 +106,6 @@
 			children = (
 				D3FDC8882F70BCCE00EFF1B3 /* Sounddeck.app */,
 				D3FDC8972F70BCD000EFF1B3 /* SounddeckTests.xctest */,
-				D3FDC8A12F70BCD000EFF1B3 /* SounddeckUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -112,6 +130,7 @@
 			);
 			name = Sounddeck;
 			packageProductDependencies = (
+				D3FDCA1B2F736B7200EFF1B3 /* FactoryKit */,
 			);
 			productName = Sounddeck;
 			productReference = D3FDC8882F70BCCE00EFF1B3 /* Sounddeck.app */;
@@ -135,33 +154,11 @@
 			);
 			name = SounddeckTests;
 			packageProductDependencies = (
+				D3FDCA1D2F736B7200EFF1B3 /* FactoryTesting */,
 			);
 			productName = SounddeckTests;
 			productReference = D3FDC8972F70BCD000EFF1B3 /* SounddeckTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
-		};
-		D3FDC8A02F70BCD000EFF1B3 /* SounddeckUITests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = D3FDC8B12F70BCD000EFF1B3 /* Build configuration list for PBXNativeTarget "SounddeckUITests" */;
-			buildPhases = (
-				D3FDC89D2F70BCD000EFF1B3 /* Sources */,
-				D3FDC89E2F70BCD000EFF1B3 /* Frameworks */,
-				D3FDC89F2F70BCD000EFF1B3 /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				D3FDC8A32F70BCD000EFF1B3 /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				D3FDC8A42F70BCD000EFF1B3 /* SounddeckUITests */,
-			);
-			name = SounddeckUITests;
-			packageProductDependencies = (
-			);
-			productName = SounddeckUITests;
-			productReference = D3FDC8A12F70BCD000EFF1B3 /* SounddeckUITests.xctest */;
-			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
 
@@ -178,11 +175,6 @@
 					};
 					D3FDC8962F70BCD000EFF1B3 = {
 						CreatedOnToolsVersion = 26.3;
-						TestTargetID = D3FDC8872F70BCCE00EFF1B3;
-					};
-					D3FDC8A02F70BCD000EFF1B3 = {
-						CreatedOnToolsVersion = 26.3;
-						TestTargetID = D3FDC8872F70BCCE00EFF1B3;
 					};
 				};
 			};
@@ -195,6 +187,9 @@
 			);
 			mainGroup = D3FDC87F2F70BCCE00EFF1B3;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				D3FDCA1A2F736B7200EFF1B3 /* XCRemoteSwiftPackageReference "Factory" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = D3FDC8892F70BCCE00EFF1B3 /* Products */;
 			projectDirPath = "";
@@ -202,7 +197,6 @@
 			targets = (
 				D3FDC8872F70BCCE00EFF1B3 /* Sounddeck */,
 				D3FDC8962F70BCD000EFF1B3 /* SounddeckTests */,
-				D3FDC8A02F70BCD000EFF1B3 /* SounddeckUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -216,13 +210,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		D3FDC8952F70BCD000EFF1B3 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		D3FDC89F2F70BCD000EFF1B3 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -246,13 +233,6 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		D3FDC89D2F70BCD000EFF1B3 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -260,11 +240,6 @@
 			isa = PBXTargetDependency;
 			target = D3FDC8872F70BCCE00EFF1B3 /* Sounddeck */;
 			targetProxy = D3FDC8982F70BCD000EFF1B3 /* PBXContainerItemProxy */;
-		};
-		D3FDC8A32F70BCD000EFF1B3 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = D3FDC8872F70BCCE00EFF1B3 /* Sounddeck */;
-			targetProxy = D3FDC8A22F70BCD000EFF1B3 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -394,12 +369,16 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Sounddeck/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Sound Deck";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "";
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -414,13 +393,15 @@
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_INTERNAL_IMPORTS_BY_DEFAULT = NO;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
 				XROS_DEPLOYMENT_TARGET = 26.2;
 			};
 			name = Debug;
@@ -436,12 +417,16 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Sounddeck/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Sound Deck";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "";
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -456,13 +441,15 @@
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_INTERNAL_IMPORTS_BY_DEFAULT = NO;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
 				XROS_DEPLOYMENT_TARGET = 26.2;
 			};
 			name = Release;
@@ -470,7 +457,6 @@
 		D3FDC8AF2F70BCD000EFF1B3 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -481,13 +467,13 @@
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Sounddeck.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Sounddeck";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
 				XROS_DEPLOYMENT_TARGET = 26.2;
 			};
 			name = Debug;
@@ -495,7 +481,6 @@
 		D3FDC8B02F70BCD000EFF1B3 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -506,61 +491,13 @@
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Sounddeck.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Sounddeck";
-				XROS_DEPLOYMENT_TARGET = 26.2;
-			};
-			name = Release;
-		};
-		D3FDC8B22F70BCD000EFF1B3 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
-				MACOSX_DEPLOYMENT_TARGET = 26.1;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = czrml.io.SounddeckUITests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = auto;
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
-				TEST_TARGET_NAME = Sounddeck;
-				XROS_DEPLOYMENT_TARGET = 26.2;
-			};
-			name = Debug;
-		};
-		D3FDC8B32F70BCD000EFF1B3 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
-				MACOSX_DEPLOYMENT_TARGET = 26.1;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = czrml.io.SounddeckUITests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = auto;
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
-				TEST_TARGET_NAME = Sounddeck;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
 				XROS_DEPLOYMENT_TARGET = 26.2;
 			};
 			name = Release;
@@ -595,16 +532,31 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		D3FDC8B12F70BCD000EFF1B3 /* Build configuration list for PBXNativeTarget "SounddeckUITests" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				D3FDC8B22F70BCD000EFF1B3 /* Debug */,
-				D3FDC8B32F70BCD000EFF1B3 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		D3FDCA1A2F736B7200EFF1B3 /* XCRemoteSwiftPackageReference "Factory" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "git@github.com:hmlongco/Factory.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.5.3;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		D3FDCA1B2F736B7200EFF1B3 /* FactoryKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D3FDCA1A2F736B7200EFF1B3 /* XCRemoteSwiftPackageReference "Factory" */;
+			productName = FactoryKit;
+		};
+		D3FDCA1D2F736B7200EFF1B3 /* FactoryTesting */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D3FDCA1A2F736B7200EFF1B3 /* XCRemoteSwiftPackageReference "Factory" */;
+			productName = FactoryTesting;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = D3FDC8802F70BCCE00EFF1B3 /* Project object */;
 }
